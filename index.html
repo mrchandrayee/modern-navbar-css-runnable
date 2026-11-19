@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111a2e">
+  <title>Modern Navbar | CSS</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page">
+    <div class="tags"><span>#MZcode</span><span>#HTML</span><span>#CSS</span></div>
+    <header class="hero">
+      <h1>Modern Navbar <span>| <em>CSS</em></span></h1>
+      <p>More video on YouTube @MzCode01</p>
+    </header>
+
+    <nav class="navbar" aria-label="Main navigation">
+      <ul>
+        <li><a href="#home" class="active" aria-current="page">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="indicator" aria-hidden="true"></div>
+    </nav>
+
+    <section class="code-panels" aria-label="Code shown in the reference video">
+      <article class="code-panel">
+        <div class="panel-head"><div class="traffic"><i></i><i></i><i></i></div><b>HTML</b></div>
+        <pre><code><span class="tag">&lt;nav</span> <span class="attr">class</span>=<span class="str">"navbar"</span><span class="tag">&gt;</span>
+  <span class="tag">&lt;ul&gt;</span>
+    <span class="tag">&lt;li&gt;&lt;a</span> <span class="attr">href</span>=<span class="str">"#"</span><span class="tag">&gt;</span>Home<span class="tag">&lt;/a&gt;&lt;/li&gt;</span>
+    <span class="tag">&lt;li&gt;&lt;a</span> <span class="attr">href</span>=<span class="str">"#"</span><span class="tag">&gt;</span>About<span class="tag">&lt;/a&gt;&lt;/li&gt;</span>
+    <span class="tag">&lt;li&gt;&lt;a</span> <span class="attr">href</span>=<span class="str">"#"</span><span class="tag">&gt;</span>Services<span class="tag">&lt;/a&gt;&lt;/li&gt;</span>
+    <span class="tag">&lt;li&gt;&lt;a</span> <span class="attr">href</span>=<span class="str">"#"</span><span class="tag">&gt;</span>Projects<span class="tag">&lt;/a&gt;&lt;/li&gt;</span>
+    <span class="tag">&lt;li&gt;&lt;a</span> <span class="attr">href</span>=<span class="str">"#"</span><span class="tag">&gt;</span>Contact<span class="tag">&lt;/a&gt;&lt;/li&gt;</span>
+    <span class="tag">&lt;div</span> <span class="attr">class</span>=<span class="str">"indicator"</span><span class="tag">&gt;&lt;/div&gt;</span>
+  <span class="tag">&lt;/ul&gt;</span>
+<span class="tag">&lt;/nav&gt;</span></code></pre>
+      </article>
+      <article class="code-panel">
+        <div class="panel-head"><div class="traffic"><i></i><i></i><i></i></div><b>CSS</b></div>
+        <pre><code><span class="sel">.navbar</span> {
+  <span class="prop">position</span>: <span class="val">relative</span>;
+  <span class="prop">padding</span>: <span class="val">15px 20px</span>;
+  <span class="prop">background</span>: <span class="val">rgba(255, 255, 255, 0.05)</span>;
+  <span class="prop">border-radius</span>: <span class="val">60px</span>;
+  <span class="prop">backdrop-filter</span>: <span class="val">blur(15px)</span>;
+  <span class="prop">box-shadow</span>: <span class="val">0 15px 35px rgba(0,0,0,0.5)</span>;
+  <span class="prop">border</span>: <span class="val">0.5px solid #ccc</span>;
+}</code></pre>
+      </article>
+    </section>
+    <p class="hint">Try selecting Home, About, Services, Projects or Contact.</p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
